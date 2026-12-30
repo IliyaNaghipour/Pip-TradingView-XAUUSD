@@ -1,4 +1,4 @@
-# Ilia-trader
+# Pip-Indicator-TradingView 
 
 Pip XAUUSD indicator — all versions in one repository.
 
